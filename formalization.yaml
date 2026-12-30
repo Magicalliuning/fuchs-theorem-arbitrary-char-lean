@@ -47,10 +47,10 @@ sources:
 
 related_formalizations:
   - id: "https://github.com/Magicalliuning/p-curvature-linear-ode-lean"
-    relationship: "related"
+    relationship: "independent"
     note: "Companion formalization of Grothendieck–Katz p-curvature algebraicity and linear Lam–Litt."
   - id: "https://github.com/Magicalliuning/effective-p-curvature-order-one-lean"
-    relationship: "related"
+    relationship: "independent"
     note: "Companion pure-Mathlib formalization of Fürnsinn–Pannier (arXiv:2510.00892v4) on the effective Kronecker theorem and order-one p-curvature conjecture."
 
 status:
