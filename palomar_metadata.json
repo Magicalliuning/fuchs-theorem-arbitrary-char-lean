@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.4",
+  "package_name": "fuchs_theorem_arbitrary_char_lean",
+  "repository": "https://github.com/Magicalliuning/fuchs-theorem-arbitrary-char-lean",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "license": "Apache-2.0",
+  "source_paper": {
+    "arxiv": "2307.01712",
+    "title": "Fuchs' theorem on linear differential equations in arbitrary characteristic",
+    "authors": [
+      "Florian Fürnsinn",
+      "Herwig Hauser"
+    ]
+  },
+  "targets": [
+    "FuchsArbitraryChar.Main.perturbation_lemma_banach",
+    "FuchsArbitraryChar.Main.perturbation_lemma_graded",
+    "FuchsArbitraryChar.Main.rootMultiplicity_eq_iff_hasseDeriv",
+    "FuchsArbitraryChar.Main.normal_form_theorem_charZero_formal",
+    "FuchsArbitraryChar.Main.fuchs_frobenius_coset_basis_charZero",
+    "FuchsArbitraryChar.Main.fuchs_frobenius_full_dimension_charZero",
+    "FuchsArbitraryChar.Main.apparent_singularities_charZero_formal",
+    "FuchsArbitraryChar.Main.convergent_normal_form_charZero",
+    "FuchsArbitraryChar.Main.fuchs_frobenius_solutions_convergent_charZero",
+    "FuchsArbitraryChar.Main.eulerPrimClosure_not_isDomain",
+    "FuchsArbitraryChar.Main.mem_epcConstants_iff",
+    "FuchsArbitraryChar.Main.isField_epcConstants",
+    "FuchsArbitraryChar.Main.zEulerDeriv_iterate_zMonom_order",
+    "FuchsArbitraryChar.Main.euler_solutions_charP",
+    "FuchsArbitraryChar.Main.epcApplyOp_embedCharPFSpace",
+    "FuchsArbitraryChar.Main.normal_form_theorem_charP",
+    "FuchsArbitraryChar.Main.fuchs_theorem_charP",
+    "FuchsArbitraryChar.Main.expCharP_exists",
+    "FuchsArbitraryChar.Main.fuchs_theorem_charP_prime_field",
+    "FuchsArbitraryChar.Main.grothendieck_p_curvature_implies_bezivin",
+    "FuchsArbitraryChar.Main.honda_no_logarithms_of_mod_p_bases"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorry_count": 0
+}

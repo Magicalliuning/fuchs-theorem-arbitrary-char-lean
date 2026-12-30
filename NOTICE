@@ -1,0 +1,8 @@
+This repository contains original Lean 4 formalization code by Magicalliuning (Apache-2.0)
+formalizing Florian Fürnsinn and Herwig Hauser, "Fuchs' theorem on linear differential equations
+in arbitrary characteristic" (arXiv:2307.01712), including the Banach and graded perturbation
+lemmas, the formal and convergent normal form theorems and Fuchs–Frobenius basis theorem in
+characteristic zero, the Euler-primitive closure and constant field theorem in characteristic p,
+the characteristic-p Euler solution space theorem, the positive-characteristic normal form and
+Fuchs theorems, and the Section 4 p-curvature applications (Grothendieck implies Bézivin and
+Honda's no-logarithm theorem via characteristic-0/characteristic-p normal form comparison).

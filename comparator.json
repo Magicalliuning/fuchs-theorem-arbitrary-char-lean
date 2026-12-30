@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FuchsArbitraryChar.Main.perturbation_lemma_banach",
+    "FuchsArbitraryChar.Main.perturbation_lemma_graded",
+    "FuchsArbitraryChar.Main.rootMultiplicity_eq_iff_hasseDeriv",
+    "FuchsArbitraryChar.Main.normal_form_theorem_charZero_formal",
+    "FuchsArbitraryChar.Main.fuchs_frobenius_coset_basis_charZero",
+    "FuchsArbitraryChar.Main.fuchs_frobenius_full_dimension_charZero",
+    "FuchsArbitraryChar.Main.apparent_singularities_charZero_formal",
+    "FuchsArbitraryChar.Main.convergent_normal_form_charZero",
+    "FuchsArbitraryChar.Main.fuchs_frobenius_solutions_convergent_charZero",
+    "FuchsArbitraryChar.Main.eulerPrimClosure_not_isDomain",
+    "FuchsArbitraryChar.Main.mem_epcConstants_iff",
+    "FuchsArbitraryChar.Main.isField_epcConstants",
+    "FuchsArbitraryChar.Main.zEulerDeriv_iterate_zMonom_order",
+    "FuchsArbitraryChar.Main.euler_solutions_charP",
+    "FuchsArbitraryChar.Main.epcApplyOp_embedCharPFSpace",
+    "FuchsArbitraryChar.Main.normal_form_theorem_charP",
+    "FuchsArbitraryChar.Main.fuchs_theorem_charP",
+    "FuchsArbitraryChar.Main.expCharP_exists",
+    "FuchsArbitraryChar.Main.fuchs_theorem_charP_prime_field",
+    "FuchsArbitraryChar.Main.grothendieck_p_curvature_implies_bezivin",
+    "FuchsArbitraryChar.Main.honda_no_logarithms_of_mod_p_bases"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
