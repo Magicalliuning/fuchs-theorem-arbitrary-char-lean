@@ -9,7 +9,7 @@ A self-contained, pure-Mathlib **Lean 4 (`v4.35.0`)** formalization of:
 ## Highlights
 
 - **Pure Mathlib (`leanprover/lean4:v4.35.0`, Mathlib `56a00585`)**: zero external dependencies beyond Mathlib4, zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms.
-- **21 target theorems** declared in `Challenge.lean` (importing only pure, theorem-free definitions from `FuchsArbitraryChar.Defs`) and proved verbatim in `Solution.lean` with only standard Lean axioms `[propext, Classical.choice, Quot.sound]`.
+- **21 target theorems** declared in `Challenge.lean` (standalone Mathlib-only, 562 lines / 29.5 KiB, zero local imports) and proved verbatim in `Solution.lean` with only standard Lean axioms `[propext, Classical.choice, Quot.sound]`.
 - Covers the entire paper end-to-end:
   1. **Perturbation Lemmas (`lem:pert`)**: both Banach-space (`perturbation_lemma_banach`) and graded formal (`perturbation_lemma_graded`) Neumann-series automorphisms.
   2. **Arbitrary-Characteristic Hasse Multiplicity (`lem:vanishingHasse`)**: `rootMultiplicity_eq_iff_hasseDeriv`.

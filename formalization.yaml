@@ -46,46 +46,102 @@ sources:
     author_endorsement: "not-contacted"
 
 related_formalizations:
-  - repository: "https://github.com/Magicalliuning/p-curvature-linear-ode-lean"
+  - id: "https://github.com/Magicalliuning/p-curvature-linear-ode-lean"
     relationship: "related"
     note: "Companion formalization of Grothendieck–Katz p-curvature algebraicity and linear Lam–Litt."
-  - repository: "https://github.com/Magicalliuning/effective-p-curvature-order-one-lean"
+  - id: "https://github.com/Magicalliuning/effective-p-curvature-order-one-lean"
     relationship: "related"
     note: "Companion pure-Mathlib formalization of Fürnsinn–Pannier (arXiv:2510.00892v4) on the effective Kronecker theorem and order-one p-curvature conjecture."
 
 status:
   scope: >-
     Formalizes all main results of arXiv:2307.01712 over pure Mathlib (Lean v4.35.0) across
-    21 target theorems in Challenge.lean / Solution.lean with zero sorry, zero admit, zero
-    native_decide, and only the standard Lean axioms [propext, Classical.choice, Quot.sound].
+    21 target theorems in standalone Mathlib-only Challenge.lean and proved Solution.lean with
+    zero sorry, zero admit, zero native_decide, and only standard Lean axioms
+    [propext, Classical.choice, Quot.sound].
   limitations: >-
     In Section 4.1 (ex:ex), the characteristic-p exponential is verified in ℛ(𝔽_p) via
     Fuchs' theorem with exact differential equation, support, and constant term; Section 4.3
     (prop:nolog(c)) proves the Honda no-logarithms consequence directly from mod-p z-free bases
     for every local exponent ρ ∈ ℚ.
+  sorry_count: 0
+  sorry_in_definitions: 0
   axioms:
     - "propext"
-    - "Classical.choice"
     - "Quot.sound"
+    - "Classical.choice"
+  main_results:
+    - declaration: "FuchsArbitraryChar.Main.normal_form_theorem_charZero_formal"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "FuchsArbitraryChar.Main.convergent_normal_form_charZero"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "FuchsArbitraryChar.Main.fuchs_frobenius_solutions_convergent_charZero"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "FuchsArbitraryChar.Main.isField_epcConstants"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "FuchsArbitraryChar.Main.normal_form_theorem_charP"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "FuchsArbitraryChar.Main.fuchs_theorem_charP"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "FuchsArbitraryChar.Main.honda_no_logarithms_of_mod_p_bases"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "gemini-4-neon-xhigh"
+      framework: "Antigravity"
+      tool_setup: "Lean 4.35.0 + Mathlib v4.35.0 (56a005855ea17e0b0958f73ec801ae140b0a1679) pure-Mathlib build"
+  notes: >-
+    All library modules, standalone Mathlib-only Challenge.lean, Solution.lean, and all 21
+    target theorem axiom reports are kernel-checked on Lean 4.35.0 with zero sorry and standard
+    axioms only.
+
+fidelity:
+  divergences: >-
+    1. Countable variables z_1, z_2, … of arXiv:2307.01712 are 0-indexed in Lean as z_0, z_1, …
+    (MvPolynomial.X 0 corresponds to z_1).
+    2. In Lemma lem:order, the nilpotency index e(α) is verified with exact boundary
+    (x ∂)^{e(α)} z^α ≠ 0 and (x ∂)^j z^α = 0 for all j > e(α).
+    3. In Challenge.lean, the unique canonical derivations δ on K(z) and ∂ on ℛ, constants 𝒞,
+    and operator action L are specified intrinsically via pure Mathlib-only term-mode predicates
+    (together with explicit existence in isField_epcConstants / fuchs_theorem_charP) so that
+    Challenge.lean imports only Mathlib and remains compact (≤ 1,000 lines, ≤ 100 KiB).
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Magicalliuning"
+  notes: >-
+    Verified that standalone Mathlib-only Challenge.lean and Solution.lean match bit-for-bit on
+    all 21 target theorems and all transitive dependency ConstantInfos with zero sorry/admit/
+    native_decide outside Challenge.lean and strictly standard axioms.
 
 alignment:
-  definitions:
-    - source: "Shift-zero linear differential operator L, initial Euler form L₀, tail T, regular singularity"
-      lean: "FuchsArbitraryChar.ShiftZeroDiffOp"
-      module: "FuchsArbitraryChar.CoreDefs"
-    - source: "Indicial polynomial χ_L and Hasse derivatives P^{[l]}"
-      lean: "FuchsArbitraryChar.indicialPoly"
-      module: "FuchsArbitraryChar.CoreDefs"
-    - source: "Characteristic-zero resonant logarithmic space ℱ^Ω and Wiener Banach space ℱ^Ω_s"
-      lean: "FuchsArbitraryChar.CharZeroFSpace"
-      module: "FuchsArbitraryChar.CharZeroDefs"
-    - source: "Euler–primitive closure ℛ and field of constants 𝒞"
-      lean: "FuchsArbitraryChar.EulerPrimClosure"
-      module: "FuchsArbitraryChar.CharPDefs"
-    - source: "Positive-characteristic pyramid polynomial space ℱ^ρ_L"
-      lean: "FuchsArbitraryChar.CharPFSpace"
-      module: "FuchsArbitraryChar.CharPDefs"
-  theorems:
+  namespace: "FuchsArbitraryChar.Main"
+  statements:
     - source: "arXiv:2307.01712 Lemma lem:pert (Banach-space Perturbation Lemma)"
       lean: "FuchsArbitraryChar.Main.perturbation_lemma_banach"
       module: "Challenge"
@@ -130,7 +186,7 @@ alignment:
       lean: "FuchsArbitraryChar.Main.mem_epcConstants_iff"
       module: "Challenge"
       status: "proved"
-    - source: "arXiv:2307.01712 Proposition prop:const (part 2: 𝒞 is a field)"
+    - source: "arXiv:2307.01712 Proposition prop:const (part 2: existence of ℛ derivation & 𝒞 is a field)"
       lean: "FuchsArbitraryChar.Main.isField_epcConstants"
       module: "Challenge"
       status: "proved"

@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "effective_p_curvature_order_one_lean",
+  "name": "fuchs_theorem_arbitrary_char_lean",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }
